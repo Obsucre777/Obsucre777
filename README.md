@@ -1,6 +1,6 @@
 # About me
 
-Software engineer interested in LLM serving, cloud-native infrastructure, and scalable backend systems.
+Software engineer interested in AI infrastructure, LLM serving, and scalable backend systems.
 
 # Technical Focus
 
